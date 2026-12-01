@@ -100,11 +100,33 @@ namespace PersonnelSystem
             try
             {
                 string search = txtSearch == null ? "" : txtSearch.Text.Trim();
-                var employees = manager.GetAllEmployees().Where(e => string.IsNullOrEmpty(search) || (e.FullName + " " + e.Department + " " + e.Position).IndexOf(search, StringComparison.CurrentCultureIgnoreCase) >= 0);
-                dgvEmployees.DataSource = employees.Select(e => new { e.Id, e.FullName, e.Department, e.Position, e.Phone }).ToList();
-                SetColumnHeader("Id", "№"); SetColumnHeader("FullName", "ФИО"); SetColumnHeader("Department", "Подразделение"); SetColumnHeader("Position", "Должность"); SetColumnHeader("Phone", "Телефон");
+
+                var employees = manager.GetAllEmployees()
+                    .Where(e => string.IsNullOrEmpty(search) ||
+                        (e.FullName + " " + e.Department + " " + e.Position)
+                        .IndexOf(search, StringComparison.CurrentCultureIgnoreCase) >= 0)
+                    .OrderBy(e => e.Id);
+
+                dgvEmployees.DataSource = employees.Select(e => new
+                {
+                    e.Id,
+                    e.FullName,
+                    e.Department,
+                    e.Position,
+                    e.Phone
+                }).ToList();
+
+                SetColumnHeader("Id", "№");
+                SetColumnHeader("FullName", "ФИО");
+                SetColumnHeader("Department", "Подразделение");
+                SetColumnHeader("Position", "Должность");
+                SetColumnHeader("Phone", "Телефон");
             }
-            catch (Exception ex) { MessageBox.Show(this, "Не удалось загрузить сотрудников: " + ex.Message, "Ошибка чтения", MessageBoxButtons.OK, MessageBoxIcon.Error); }
+            catch (Exception ex)
+            {
+                MessageBox.Show(this, "Не удалось загрузить сотрудников: " + ex.Message,
+                    "Ошибка чтения", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
         private void SetColumnHeader(string name, string header) { if (dgvEmployees.Columns.Contains(name)) dgvEmployees.Columns[name].HeaderText = header; }
     }
