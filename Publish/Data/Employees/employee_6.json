@@ -1,0 +1,55 @@
+{
+  "Id": 6,
+  "FullName": "Васильева Елена Павловна",
+  "Gender": "Женский",
+  "BirthDate": "1983-09-15T00:00:00",
+  "BirthPlace": "г. Новосибирск",
+  "Address": "г. Новосибирск, ул. Университетская, д. 15",
+  "Phone": "+7 (383) 200-00-06",
+  "Email": "vasilieva@example.test",
+  "EducationLevel": "Высшее",
+  "Institution": "Новосибирский государственный университет",
+  "GraduationYear": 2006,
+  "Specialty": "Биология",
+  "EducationDocument": "Диплом о высшем образовании (вымышленные демонстрационные данные)",
+  "Degree": "Не имеется",
+  "AcademicTitle": "Не имеется",
+  "Department": "Факультет естественных наук",
+  "Position": "Доцент",
+  "WorkStartDate": "2016-09-01T00:00:00",
+  "PassportNumber": "4500 100005",
+  "PassportDate": "2003-06-15T00:00:00",
+  "PassportIssuedBy": "Тестовые данные",
+  "PhotoPath": "",
+  "PreviousWorks": [
+    {
+      "Id": "d5d6d2c5-c12b-45a5-9ef0-53eb45acf944",
+      "CompanyName": "Учебный центр Новосибирска",
+      "Address": "г. Новосибирск",
+      "Phone": "+7 (383) 210-00-01",
+      "WorkPeriod": "2012–2015",
+      "LastPosition": "Специалист",
+      "DismissalReason": "Переход на новое место работы"
+    }
+  ],
+  "PositionChanges": [
+    {
+      "NewPosition": "Доцент",
+      "NewDepartment": "Факультет естественных наук",
+      "Reason": "Плановое кадровое перемещение",
+      "Id": "2febf016-5419-40e0-b550-a37e3086dc7a",
+      "OrderDate": "2018-03-01T00:00:00",
+      "OrderNumber": "К-205"
+    }
+  ],
+  "DisciplinaryActions": [],
+  "Rewards": [
+    {
+      "RewardType": "Благодарность ректора",
+      "Description": "За добросовестную работу",
+      "Id": "2a618e2d-5c3f-497d-b3df-13666cbf4940",
+      "OrderDate": "2019-06-01T00:00:00",
+      "OrderNumber": "П-305"
+    }
+  ]
+}

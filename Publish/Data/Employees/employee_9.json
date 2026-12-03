@@ -1,0 +1,55 @@
+{
+  "Id": 9,
+  "FullName": "Фёдоров Павел Михайлович",
+  "Gender": "Мужской",
+  "BirthDate": "1981-04-18T00:00:00",
+  "BirthPlace": "г. Новосибирск",
+  "Address": "г. Новосибирск, ул. Университетская, д. 18",
+  "Phone": "+7 (383) 200-00-09",
+  "Email": "fedorov@example.test",
+  "EducationLevel": "Высшее",
+  "Institution": "Новосибирский государственный университет",
+  "GraduationYear": 2004,
+  "Specialty": "Инженерное дело",
+  "EducationDocument": "Диплом о высшем образовании (вымышленные демонстрационные данные)",
+  "Degree": "Не имеется",
+  "AcademicTitle": "Не имеется",
+  "Department": "Хозяйственный отдел",
+  "Position": "Инженер",
+  "WorkStartDate": "2013-09-01T00:00:00",
+  "PassportNumber": "4500 100008",
+  "PassportDate": "2001-06-15T00:00:00",
+  "PassportIssuedBy": "Тестовые данные",
+  "PhotoPath": "",
+  "PreviousWorks": [
+    {
+      "Id": "e290d602-1ca1-49cf-bbc1-d7cd6acc1770",
+      "CompanyName": "Учебный центр Новосибирска",
+      "Address": "г. Новосибирск",
+      "Phone": "+7 (383) 210-00-01",
+      "WorkPeriod": "2009–2012",
+      "LastPosition": "Специалист",
+      "DismissalReason": "Переход на новое место работы"
+    }
+  ],
+  "PositionChanges": [
+    {
+      "NewPosition": "Инженер",
+      "NewDepartment": "Хозяйственный отдел",
+      "Reason": "Плановое кадровое перемещение",
+      "Id": "0383f85d-b656-4534-8211-0a0fd869f3bd",
+      "OrderDate": "2015-03-01T00:00:00",
+      "OrderNumber": "К-208"
+    }
+  ],
+  "DisciplinaryActions": [],
+  "Rewards": [
+    {
+      "RewardType": "Благодарность ректора",
+      "Description": "За добросовестную работу",
+      "Id": "85943da4-a31c-400c-b2a4-273b0b892f0a",
+      "OrderDate": "2016-06-01T00:00:00",
+      "OrderNumber": "П-308"
+    }
+  ]
+}

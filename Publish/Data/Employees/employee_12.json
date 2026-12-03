@@ -1,0 +1,55 @@
+{
+  "Id": 12,
+  "FullName": "Лебедева Наталья Ильинична",
+  "Gender": "Женский",
+  "BirthDate": "1994-07-21T00:00:00",
+  "BirthPlace": "г. Новосибирск",
+  "Address": "г. Новосибирск, ул. Университетская, д. 21",
+  "Phone": "+7 (383) 200-00-13",
+  "Email": "lebedeva@example.test",
+  "EducationLevel": "Высшее",
+  "Institution": "Новосибирский государственный университет",
+  "GraduationYear": 2017,
+  "Specialty": "Документоведение",
+  "EducationDocument": "Диплом о высшем образовании (вымышленные демонстрационные данные)",
+  "Degree": "Не имеется",
+  "AcademicTitle": "Не имеется",
+  "Department": "Приёмная комиссия",
+  "Position": "Секретарь",
+  "WorkStartDate": "2022-09-01T00:00:00",
+  "PassportNumber": "4500 100011",
+  "PassportDate": "2014-06-15T00:00:00",
+  "PassportIssuedBy": "Тестовые данные",
+  "PhotoPath": "",
+  "PreviousWorks": [
+    {
+      "Id": "6459c3e1-de56-47b9-89d9-0306c1bf71ff",
+      "CompanyName": "Учебный центр Новосибирска",
+      "Address": "г. Новосибирск",
+      "Phone": "+7 (383) 210-00-01",
+      "WorkPeriod": "2018–2021",
+      "LastPosition": "Специалист",
+      "DismissalReason": "Переход на новое место работы"
+    }
+  ],
+  "PositionChanges": [
+    {
+      "NewPosition": "Секретарь",
+      "NewDepartment": "Приёмная комиссия",
+      "Reason": "Плановое кадровое перемещение",
+      "Id": "92e7ca82-b582-4278-aed5-7e05a9c1e736",
+      "OrderDate": "2024-03-01T00:00:00",
+      "OrderNumber": "К-211"
+    }
+  ],
+  "DisciplinaryActions": [],
+  "Rewards": [
+    {
+      "RewardType": "Благодарность ректора",
+      "Description": "За добросовестную работу",
+      "Id": "1200d233-4876-4dcb-862a-9f8938b1c8dd",
+      "OrderDate": "2025-06-01T00:00:00",
+      "OrderNumber": "П-311"
+    }
+  ]
+}

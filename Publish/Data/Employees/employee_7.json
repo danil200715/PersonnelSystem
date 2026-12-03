@@ -1,0 +1,55 @@
+{
+  "Id": 7,
+  "FullName": "Морозов Андрей Николаевич",
+  "Gender": "Мужской",
+  "BirthDate": "1990-10-16T00:00:00",
+  "BirthPlace": "г. Новосибирск",
+  "Address": "г. Новосибирск, ул. Университетская, д. 16",
+  "Phone": "+7 (383) 200-00-07",
+  "Email": "morozov@example.test",
+  "EducationLevel": "Высшее",
+  "Institution": "Новосибирский государственный университет",
+  "GraduationYear": 2013,
+  "Specialty": "Библиотечное дело",
+  "EducationDocument": "Диплом о высшем образовании (вымышленные демонстрационные данные)",
+  "Degree": "Не имеется",
+  "AcademicTitle": "Не имеется",
+  "Department": "Библиотека",
+  "Position": "Библиотекарь",
+  "WorkStartDate": "2017-09-01T00:00:00",
+  "PassportNumber": "4500 100006",
+  "PassportDate": "2010-06-15T00:00:00",
+  "PassportIssuedBy": "Тестовые данные",
+  "PhotoPath": "",
+  "PreviousWorks": [
+    {
+      "Id": "c998c803-3752-4340-80f9-f727a520b39f",
+      "CompanyName": "Учебный центр Новосибирска",
+      "Address": "г. Новосибирск",
+      "Phone": "+7 (383) 210-00-01",
+      "WorkPeriod": "2013–2016",
+      "LastPosition": "Специалист",
+      "DismissalReason": "Переход на новое место работы"
+    }
+  ],
+  "PositionChanges": [
+    {
+      "NewPosition": "Библиотекарь",
+      "NewDepartment": "Библиотека",
+      "Reason": "Плановое кадровое перемещение",
+      "Id": "4405a744-b492-408b-9527-8ee36edb13de",
+      "OrderDate": "2019-03-01T00:00:00",
+      "OrderNumber": "К-206"
+    }
+  ],
+  "DisciplinaryActions": [],
+  "Rewards": [
+    {
+      "RewardType": "Благодарность ректора",
+      "Description": "За добросовестную работу",
+      "Id": "b3bf1e28-e3c3-48cd-8848-cea479ea4268",
+      "OrderDate": "2020-06-01T00:00:00",
+      "OrderNumber": "П-306"
+    }
+  ]
+}

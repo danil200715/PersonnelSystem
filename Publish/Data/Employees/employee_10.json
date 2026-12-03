@@ -1,0 +1,55 @@
+{
+  "Id": 10,
+  "FullName": "Захарова Ирина Дмитриевна",
+  "Gender": "Женский",
+  "BirthDate": "1991-05-19T00:00:00",
+  "BirthPlace": "г. Новосибирск",
+  "Address": "г. Новосибирск, ул. Университетская, д. 19",
+  "Phone": "+7 (383) 200-00-11",
+  "Email": "zakharova@example.test",
+  "EducationLevel": "Высшее",
+  "Institution": "Новосибирский государственный университет",
+  "GraduationYear": 2014,
+  "Specialty": "Химия",
+  "EducationDocument": "Диплом о высшем образовании (вымышленные демонстрационные данные)",
+  "Degree": "Не имеется",
+  "AcademicTitle": "Не имеется",
+  "Department": "Научный отдел",
+  "Position": "Научный сотрудник",
+  "WorkStartDate": "2019-09-01T00:00:00",
+  "PassportNumber": "4500 100009",
+  "PassportDate": "2011-06-15T00:00:00",
+  "PassportIssuedBy": "Тестовые данные",
+  "PhotoPath": "",
+  "PreviousWorks": [
+    {
+      "Id": "272b783a-c4dc-4175-b60f-6655759e8f36",
+      "CompanyName": "Учебный центр Новосибирска",
+      "Address": "г. Новосибирск",
+      "Phone": "+7 (383) 210-00-01",
+      "WorkPeriod": "2015–2018",
+      "LastPosition": "Специалист",
+      "DismissalReason": "Переход на новое место работы"
+    }
+  ],
+  "PositionChanges": [
+    {
+      "NewPosition": "Научный сотрудник",
+      "NewDepartment": "Научный отдел",
+      "Reason": "Плановое кадровое перемещение",
+      "Id": "a81f52cd-203c-48e4-b293-98da662cf031",
+      "OrderDate": "2021-03-01T00:00:00",
+      "OrderNumber": "К-209"
+    }
+  ],
+  "DisciplinaryActions": [],
+  "Rewards": [
+    {
+      "RewardType": "Благодарность ректора",
+      "Description": "За добросовестную работу",
+      "Id": "65bf3527-437c-4689-b2fe-3dff34703fb0",
+      "OrderDate": "2022-06-01T00:00:00",
+      "OrderNumber": "П-309"
+    }
+  ]
+}

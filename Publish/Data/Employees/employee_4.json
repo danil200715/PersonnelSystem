@@ -1,0 +1,55 @@
+{
+  "Id": 4,
+  "FullName": "Кузнецова Анна Викторовна",
+  "Gender": "Женский",
+  "BirthDate": "1997-07-13T00:00:00",
+  "BirthPlace": "г. Новосибирск",
+  "Address": "г. Новосибирск, ул. Университетская, д. 13",
+  "Phone": "+7 (383) 200-00-04",
+  "Email": "kuznetsova@example.test",
+  "EducationLevel": "Высшее",
+  "Institution": "Новосибирский государственный университет",
+  "GraduationYear": 2020,
+  "Specialty": "Информационные системы",
+  "EducationDocument": "Диплом о высшем образовании (вымышленные демонстрационные данные)",
+  "Degree": "Не имеется",
+  "AcademicTitle": "Не имеется",
+  "Department": "IT-отдел",
+  "Position": "Системный администратор",
+  "WorkStartDate": "2021-09-01T00:00:00",
+  "PassportNumber": "4500 100003",
+  "PassportDate": "2017-06-15T00:00:00",
+  "PassportIssuedBy": "Тестовые данные",
+  "PhotoPath": "",
+  "PreviousWorks": [
+    {
+      "Id": "008f9faf-6aeb-4cc4-b328-c2d8fb63adf7",
+      "CompanyName": "Учебный центр Новосибирска",
+      "Address": "г. Новосибирск",
+      "Phone": "+7 (383) 210-00-01",
+      "WorkPeriod": "2017–2020",
+      "LastPosition": "Специалист",
+      "DismissalReason": "Переход на новое место работы"
+    }
+  ],
+  "PositionChanges": [
+    {
+      "NewPosition": "Системный администратор",
+      "NewDepartment": "IT-отдел",
+      "Reason": "Плановое кадровое перемещение",
+      "Id": "a596b42f-b172-4786-96ea-116c3018e062",
+      "OrderDate": "2023-03-01T00:00:00",
+      "OrderNumber": "К-203"
+    }
+  ],
+  "DisciplinaryActions": [],
+  "Rewards": [
+    {
+      "RewardType": "Благодарность ректора",
+      "Description": "За добросовестную работу",
+      "Id": "128a9546-6dd4-49b9-bd1f-4588d0b26af6",
+      "OrderDate": "2024-06-01T00:00:00",
+      "OrderNumber": "П-303"
+    }
+  ]
+}

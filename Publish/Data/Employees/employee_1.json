@@ -1,0 +1,55 @@
+{
+  "Id": 1,
+  "FullName": "Иванов Алексей Сергеевич",
+  "Gender": "Мужской",
+  "BirthDate": "1992-04-10T00:00:00",
+  "BirthPlace": "г. Новосибирск",
+  "Address": "г. Новосибирск, ул. Университетская, д. 10",
+  "Phone": "+7 (383) 200-00-01",
+  "Email": "ivanov@example.test",
+  "EducationLevel": "Высшее",
+  "Institution": "Новосибирский государственный университет",
+  "GraduationYear": 2015,
+  "Specialty": "Управление персоналом",
+  "EducationDocument": "Диплом о высшем образовании (вымышленные демонстрационные данные)",
+  "Degree": "Не имеется",
+  "AcademicTitle": "Не имеется",
+  "Department": "Отдел кадров",
+  "Position": "Специалист",
+  "WorkStartDate": "2018-09-01T00:00:00",
+  "PassportNumber": "4500 100000",
+  "PassportDate": "2012-06-15T00:00:00",
+  "PassportIssuedBy": "Тестовые данные",
+  "PhotoPath": "",
+  "PreviousWorks": [
+    {
+      "Id": "43f7c8a7-795d-42ce-ab28-f1e2f7cd7c0e",
+      "CompanyName": "Учебный центр Новосибирска",
+      "Address": "г. Новосибирск",
+      "Phone": "+7 (383) 210-00-01",
+      "WorkPeriod": "2014–2017",
+      "LastPosition": "Специалист",
+      "DismissalReason": "Переход на новое место работы"
+    }
+  ],
+  "PositionChanges": [
+    {
+      "NewPosition": "Специалист",
+      "NewDepartment": "Отдел кадров",
+      "Reason": "Плановое кадровое перемещение",
+      "Id": "686792b9-a6f2-4c21-9c1f-26da95d4d3c5",
+      "OrderDate": "2020-03-01T00:00:00",
+      "OrderNumber": "К-200"
+    }
+  ],
+  "DisciplinaryActions": [],
+  "Rewards": [
+    {
+      "RewardType": "Благодарность ректора",
+      "Description": "За добросовестную работу",
+      "Id": "8413951f-e082-4255-83b1-df2f16b753de",
+      "OrderDate": "2021-06-01T00:00:00",
+      "OrderNumber": "П-300"
+    }
+  ]
+}

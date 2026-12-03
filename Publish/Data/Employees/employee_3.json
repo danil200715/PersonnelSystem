@@ -1,0 +1,63 @@
+{
+  "Id": 3,
+  "FullName": "Смирнов Дмитрий Олегович",
+  "Gender": "Мужской",
+  "BirthDate": "1988-06-12T00:00:00",
+  "BirthPlace": "г. Новосибирск",
+  "Address": "г. Новосибирск, ул. Университетская, д. 12",
+  "Phone": "+7 (383) 200-00-03",
+  "Email": "smirnov@example.test",
+  "EducationLevel": "Высшее",
+  "Institution": "Новосибирский государственный университет",
+  "GraduationYear": 2011,
+  "Specialty": "Педагогика",
+  "EducationDocument": "Диплом о высшем образовании (вымышленные демонстрационные данные)",
+  "Degree": "Не имеется",
+  "AcademicTitle": "Не имеется",
+  "Department": "Учебный отдел",
+  "Position": "Методист",
+  "WorkStartDate": "2012-09-01T00:00:00",
+  "PassportNumber": "4500 100002",
+  "PassportDate": "2008-06-15T00:00:00",
+  "PassportIssuedBy": "Тестовые данные",
+  "PhotoPath": "",
+  "PreviousWorks": [
+    {
+      "Id": "19bc2fa3-22e1-4140-8cfe-763a6c05d4a3",
+      "CompanyName": "Учебный центр Новосибирска",
+      "Address": "г. Новосибирск",
+      "Phone": "+7 (383) 210-00-01",
+      "WorkPeriod": "2008–2011",
+      "LastPosition": "Специалист",
+      "DismissalReason": "Переход на новое место работы"
+    }
+  ],
+  "PositionChanges": [
+    {
+      "NewPosition": "Методист",
+      "NewDepartment": "Учебный отдел",
+      "Reason": "Плановое кадровое перемещение",
+      "Id": "cde38d05-a11a-4063-ab0c-d98744591793",
+      "OrderDate": "2014-03-01T00:00:00",
+      "OrderNumber": "К-202"
+    }
+  ],
+  "DisciplinaryActions": [
+    {
+      "ActionType": "Замечание",
+      "Description": "Демонстрационная запись",
+      "Id": "6488d0ce-97cf-40a4-ab15-50d855fa2bfa",
+      "OrderDate": "2013-10-01T00:00:00",
+      "OrderNumber": "В-402"
+    }
+  ],
+  "Rewards": [
+    {
+      "RewardType": "Благодарность ректора",
+      "Description": "За добросовестную работу",
+      "Id": "6e4514f8-4c62-4225-ab1a-6a11f50203f5",
+      "OrderDate": "2015-06-01T00:00:00",
+      "OrderNumber": "П-302"
+    }
+  ]
+}

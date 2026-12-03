@@ -1,0 +1,63 @@
+{
+  "Id": 11,
+  "FullName": "Волков Роман Евгеньевич",
+  "Gender": "Мужской",
+  "BirthDate": "1986-06-20T00:00:00",
+  "BirthPlace": "г. Новосибирск",
+  "Address": "г. Новосибирск, ул. Университетская, д. 20",
+  "Phone": "+7 (383) 200-00-12",
+  "Email": "volkov@example.test",
+  "EducationLevel": "Высшее",
+  "Institution": "Новосибирский государственный университет",
+  "GraduationYear": 2009,
+  "Specialty": "Физическая культура",
+  "EducationDocument": "Диплом о высшем образовании (вымышленные демонстрационные данные)",
+  "Degree": "Не имеется",
+  "AcademicTitle": "Не имеется",
+  "Department": "Спортивный комплекс",
+  "Position": "Тренер",
+  "WorkStartDate": "2012-09-01T00:00:00",
+  "PassportNumber": "4500 100010",
+  "PassportDate": "2006-06-15T00:00:00",
+  "PassportIssuedBy": "Тестовые данные",
+  "PhotoPath": "",
+  "PreviousWorks": [
+    {
+      "Id": "43195923-a3a7-4e69-894d-288abe593c85",
+      "CompanyName": "Учебный центр Новосибирска",
+      "Address": "г. Новосибирск",
+      "Phone": "+7 (383) 210-00-01",
+      "WorkPeriod": "2008–2011",
+      "LastPosition": "Специалист",
+      "DismissalReason": "Переход на новое место работы"
+    }
+  ],
+  "PositionChanges": [
+    {
+      "NewPosition": "Тренер",
+      "NewDepartment": "Спортивный комплекс",
+      "Reason": "Плановое кадровое перемещение",
+      "Id": "3aa9a1a7-005d-4371-b08e-a484f6dd4bf4",
+      "OrderDate": "2014-03-01T00:00:00",
+      "OrderNumber": "К-210"
+    }
+  ],
+  "DisciplinaryActions": [
+    {
+      "ActionType": "Замечание",
+      "Description": "Демонстрационная запись",
+      "Id": "14aecf59-d973-446b-abbd-2f15194dcd8f",
+      "OrderDate": "2013-10-01T00:00:00",
+      "OrderNumber": "В-410"
+    }
+  ],
+  "Rewards": [
+    {
+      "RewardType": "Благодарность ректора",
+      "Description": "За добросовестную работу",
+      "Id": "9b5da339-37b9-46cc-b31e-a471522bb312",
+      "OrderDate": "2015-06-01T00:00:00",
+      "OrderNumber": "П-310"
+    }
+  ]
+}

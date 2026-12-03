@@ -1,0 +1,55 @@
+{
+  "Id": 5,
+  "FullName": "Соколов Максим Игоревич",
+  "Gender": "Мужской",
+  "BirthDate": "1985-08-14T00:00:00",
+  "BirthPlace": "г. Новосибирск",
+  "Address": "г. Новосибирск, ул. Университетская, д. 14",
+  "Phone": "+7 (383) 200-00-05",
+  "Email": "sokolov@example.test",
+  "EducationLevel": "Высшее",
+  "Institution": "Новосибирский государственный университет",
+  "GraduationYear": 2008,
+  "Specialty": "Юриспруденция",
+  "EducationDocument": "Диплом о высшем образовании (вымышленные демонстрационные данные)",
+  "Degree": "Не имеется",
+  "AcademicTitle": "Не имеется",
+  "Department": "Юридический отдел",
+  "Position": "Юрисконсульт",
+  "WorkStartDate": "2010-09-01T00:00:00",
+  "PassportNumber": "4500 100004",
+  "PassportDate": "2005-06-15T00:00:00",
+  "PassportIssuedBy": "Тестовые данные",
+  "PhotoPath": "",
+  "PreviousWorks": [
+    {
+      "Id": "e01efc7a-2b3f-42de-9801-bc7b1c9006cc",
+      "CompanyName": "Учебный центр Новосибирска",
+      "Address": "г. Новосибирск",
+      "Phone": "+7 (383) 210-00-01",
+      "WorkPeriod": "2006–2009",
+      "LastPosition": "Специалист",
+      "DismissalReason": "Переход на новое место работы"
+    }
+  ],
+  "PositionChanges": [
+    {
+      "NewPosition": "Юрисконсульт",
+      "NewDepartment": "Юридический отдел",
+      "Reason": "Плановое кадровое перемещение",
+      "Id": "96579cd3-0a21-40f2-b692-b00547c83c22",
+      "OrderDate": "2012-03-01T00:00:00",
+      "OrderNumber": "К-204"
+    }
+  ],
+  "DisciplinaryActions": [],
+  "Rewards": [
+    {
+      "RewardType": "Благодарность ректора",
+      "Description": "За добросовестную работу",
+      "Id": "f514684b-a160-4757-972d-225e487ee1dd",
+      "OrderDate": "2013-06-01T00:00:00",
+      "OrderNumber": "П-304"
+    }
+  ]
+}

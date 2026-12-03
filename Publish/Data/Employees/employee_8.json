@@ -1,0 +1,63 @@
+{
+  "Id": 8,
+  "FullName": "Новикова Ольга Сергеевна",
+  "Gender": "Женский",
+  "BirthDate": "1987-11-17T00:00:00",
+  "BirthPlace": "г. Новосибирск",
+  "Address": "г. Новосибирск, ул. Университетская, д. 17",
+  "Phone": "+7 (383) 200-00-08",
+  "Email": "novikova@example.test",
+  "EducationLevel": "Высшее",
+  "Institution": "Новосибирский государственный университет",
+  "GraduationYear": 2010,
+  "Specialty": "Лингвистика",
+  "EducationDocument": "Диплом о высшем образовании (вымышленные демонстрационные данные)",
+  "Degree": "Не имеется",
+  "AcademicTitle": "Не имеется",
+  "Department": "Международный отдел",
+  "Position": "Ведущий специалист",
+  "WorkStartDate": "2015-09-01T00:00:00",
+  "PassportNumber": "4500 100007",
+  "PassportDate": "2007-06-15T00:00:00",
+  "PassportIssuedBy": "Тестовые данные",
+  "PhotoPath": "",
+  "PreviousWorks": [
+    {
+      "Id": "bd4b61bd-a655-411a-8d2a-81a3972dac2a",
+      "CompanyName": "Учебный центр Новосибирска",
+      "Address": "г. Новосибирск",
+      "Phone": "+7 (383) 210-00-01",
+      "WorkPeriod": "2011–2014",
+      "LastPosition": "Специалист",
+      "DismissalReason": "Переход на новое место работы"
+    }
+  ],
+  "PositionChanges": [
+    {
+      "NewPosition": "Ведущий специалист",
+      "NewDepartment": "Международный отдел",
+      "Reason": "Плановое кадровое перемещение",
+      "Id": "63e8dae4-d801-4c6d-b01b-8b39752070f4",
+      "OrderDate": "2017-03-01T00:00:00",
+      "OrderNumber": "К-207"
+    }
+  ],
+  "DisciplinaryActions": [
+    {
+      "ActionType": "Замечание",
+      "Description": "Демонстрационная запись",
+      "Id": "08fd6099-3caf-44cf-afb7-58b63ca1ba50",
+      "OrderDate": "2016-10-01T00:00:00",
+      "OrderNumber": "В-407"
+    }
+  ],
+  "Rewards": [
+    {
+      "RewardType": "Благодарность ректора",
+      "Description": "За добросовестную работу",
+      "Id": "6c6b1251-6b34-404c-965b-a3c9c2b7c8d3",
+      "OrderDate": "2018-06-01T00:00:00",
+      "OrderNumber": "П-307"
+    }
+  ]
+}

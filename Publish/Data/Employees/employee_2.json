@@ -1,0 +1,55 @@
+{
+  "Id": 2,
+  "FullName": "Петрова Мария Андреевна",
+  "Gender": "Женский",
+  "BirthDate": "1995-05-11T00:00:00",
+  "BirthPlace": "г. Новосибирск",
+  "Address": "г. Новосибирск, ул. Университетская, д. 11",
+  "Phone": "+7 (383) 200-00-10",
+  "Email": "petrova@example.test",
+  "EducationLevel": "Высшее",
+  "Institution": "Новосибирский государственный университет",
+  "GraduationYear": 2018,
+  "Specialty": "Экономика",
+  "EducationDocument": "Диплом о высшем образовании (вымышленные демонстрационные данные)",
+  "Degree": "Не имеется",
+  "AcademicTitle": "Не имеется",
+  "Department": "Бухгалтерия",
+  "Position": "Бухгалтер",
+  "WorkStartDate": "2020-09-01T00:00:00",
+  "PassportNumber": "4500 100001",
+  "PassportDate": "2015-06-15T00:00:00",
+  "PassportIssuedBy": "Тестовые данные",
+  "PhotoPath": "",
+  "PreviousWorks": [
+    {
+      "Id": "295848f6-9604-4836-8345-da55347999d1",
+      "CompanyName": "Учебный центр Новосибирска",
+      "Address": "г. Новосибирск",
+      "Phone": "+7 (383) 210-00-01",
+      "WorkPeriod": "2016–2019",
+      "LastPosition": "Специалист",
+      "DismissalReason": "Переход на новое место работы"
+    }
+  ],
+  "PositionChanges": [
+    {
+      "NewPosition": "Бухгалтер",
+      "NewDepartment": "Бухгалтерия",
+      "Reason": "Плановое кадровое перемещение",
+      "Id": "16acc093-1b69-47c9-a433-f6f6f03ae2bd",
+      "OrderDate": "2022-03-01T00:00:00",
+      "OrderNumber": "К-201"
+    }
+  ],
+  "DisciplinaryActions": [],
+  "Rewards": [
+    {
+      "RewardType": "Благодарность ректора",
+      "Description": "За добросовестную работу",
+      "Id": "9825cf3b-cee8-43a2-8c88-c2bd087b9e45",
+      "OrderDate": "2023-06-01T00:00:00",
+      "OrderNumber": "П-301"
+    }
+  ]
+}
